@@ -1,0 +1,7 @@
+platform,seed,goal_reached,replay_time_s,end_distance_m,end_yaw_error_rad,cross_track_p95_m,optimizer_p95_ms,reverse_count,curvature_violation_count,occupied_sweep_count
+development_x86_64,700,true,56.9,0.2374,0.1034,0.0235,28.86,0,0,0
+development_x86_64,701,true,60.1,0.2422,0.1106,0.0221,29.20,0,0,0
+development_x86_64,702,true,61.5,0.2453,0.1112,0.0125,29.59,0,0,0
+development_x86_64,703,true,61.5,0.2478,0.1041,0.0243,29.30,0,0,0
+j6m_arm64,700,true,57.2,0.2385,0.1045,0.0254,43.24,0,0,0
+j6m_arm64,701,true,60.8,0.2416,0.1107,0.0225,43.46,0,0,0

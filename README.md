@@ -14,6 +14,12 @@
 
 Voice 已整合到 `cleannav-hmi/voice/`，不再新建独立 GitHub 仓库。
 
+## J6M 实车与 MPPI 进展
+
+CleanNav 面向 Ackermann 无人清扫车，已完成从多雷达采集、地图复核到车载定位、安全控制及底盘反馈的实车集成。定制 MPPI 已在 J6M ARM64 装载，两组板上影子回放均进入目标容差，优化器耗时 P95 为 **43.24–43.46 ms**。同一项目的固定路线实车集成基线已完成两轮到达，动态试验记录到 **11 次自动停车后续行**。定制 MPPI 的实车全程到达仍待验证。
+
+[实车实验进展](docs/J6M_VEHICLE_PROGRESS.md) · [两域控代码结构](docs/j6m-field/architecture.md) · [实验记录与量化结果](docs/j6m-field/experiments.md)
+
 ## 1. 当前系统结构
 
 上层任务链：
